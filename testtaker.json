@@ -255,7 +255,8 @@
           "type": "string"
         },
         "label": {
-          "type": "string"
+          "type": "string",
+          "description": "Wird das Label verwendet, erscheint es in Klammern hinter dem Namen der Gruppe, in der sich der Gruppenmonitor-Login befindet. Ist das nicht gewünscht, wird das Attribut einfach nicht aufgeführt."
         },
         "blockColumn": {
           "type": "string",
